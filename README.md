@@ -1,2 +1,63 @@
-# ACMP
+# AI Content Management Protocol (ACMP)
+
+English | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md)
+
 An open, standardized, and freely adoptable framework for AI content governance across online communities.
+
+**Status: v0.1.0-draft — Phase 1 & 2 foundation and classification.** This is a working draft, not a finalized or officially recognized standard.
+
+## What is ACMP?
+
+ACMP is a proposed general-purpose framework for forums, social platforms, group chats, open-source communities, and other online communities. Inspired by the standardized adoption model of open-source licenses, it aims to provide a family of reusable AI content management protocols with different levels of restriction.
+
+Communities should be able to choose whether and how to restrict AI content. ACMP does not advocate either unrestricted AI use or a universal ban. Its purpose is to make restrictions clear, consistent, non-discriminatory, and practical to enforce.
+
+An adopted AI Content Management Protocol should be published as a standalone policy, separate from ordinary community rules. General rules on spam, harassment, privacy, infringement, and other misconduct remain applicable. ACMP is a community governance framework, not a copyright license, law, or network communication protocol.
+
+## Three fundamental principles
+
+All ACMP protocols must respect:
+
+1. **Separation of core content and hosting platforms.** Regulate the core content being shared, not the tools or platforms that merely host, display, or distribute it.
+2. **Non-discrimination and technological neutrality.** Do not impose discriminatory restrictions based on who creates content or which AI product is used.
+3. **Clear boundaries.** Define what is regulated, which conduct is restricted, where and when the rules apply, and how decisions are made.
+
+See [Fundamental Principles](PRINCIPLES.md).
+
+## Content classification
+
+ACMP distinguishes content produced with AI from content about AI.
+
+| Group | Categories |
+| --- | --- |
+| AI-generated content (G) | G1: Video; G2: Images; G3: Articles and text; G4: Programming; G5: Other outputs |
+| AI-related content (R) | R1: AI news; R2: AI usage; R3: General AI discussion |
+
+Two AI involvement types are used: **AI-created content (AIC)**, where AI performs the core creative work, and **AI-assisted creation (AIA)**, where humans perform the core creative work and AI assists. No numerical AI-percentage thresholds are required.
+
+The groups may overlap: a human-written AI news article is R1, while an AI-written AI news article may be both R1 and G3-AIC. Restrictions on generated content do not automatically apply to AI-related discussion.
+
+See [Classification and terminology](CLASSIFICATION.md) for definitions and examples.
+
+## Project roadmap
+
+| Phase | Scope | Status |
+| --- | --- | --- |
+| 1 | Foundation, scope and fundamental principles | Initial draft |
+| 2 | Classification and terminology | Initial draft |
+| 3 | Standard protocol variants and restriction levels | Planned |
+| 4 | Optional modules and compatibility | Planned |
+| 5 | Moderation, evidence and appeals | Planned |
+| 6 | Practical case testing | Planned |
+| 7 | Public consultation and revisions | Planned |
+| 8 | Stable v1.0 specification | Planned |
+
+The number and exact rules of the future protocol variants are not yet fixed. No official website is currently planned for this initial stage; GitHub is the primary publication and discussion venue.
+
+## Participation
+
+Suggestions, real-world moderation cases, terminology improvements, and translations are welcome through [Issues](https://github.com/Evan-Windproof/ACMP/issues) and pull requests. Please focus on the merits of the proposed rules rather than individual communities or AI vendors.
+
+ACMP is intended to be free to adopt. The formal document license and adoption terms are pending a maintainer decision; no final copyright license is asserted by this draft.
+
+Project initiated by [Evan Windproof](https://github.com/Evan-Windproof).
