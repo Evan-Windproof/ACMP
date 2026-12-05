@@ -4,7 +4,7 @@ English | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md)
 
 An open, standardized, and freely adoptable framework for AI content governance across online communities.
 
-**Status: v0.1.0-draft — Phase 1 & 2 foundation and classification.** This is a working draft, not a finalized or officially recognized standard.
+**Status: v0.1.0-draft — Phase 1–3 foundation, classification and protocol families.** This is a working draft, not a finalized or officially recognized standard.
 
 ## What is ACMP?
 
@@ -42,20 +42,32 @@ The groups may overlap: a human-written AI news article is R1, while an AI-writt
 
 See [Classification and terminology](CLASSIFICATION.md) for definitions and examples.
 
+## Five protocol families
+
+| Protocol | Initial scope |
+| --- | --- |
+| [ACMP-1 — Permissive Protocol](protocols/ACMP-1/README.md) | Broadly allows AI creation and discussion; disclosure and frequency conditions may apply. |
+| [ACMP-2 — Weak Restriction Protocol](protocols/ACMP-2/README.md) | Generally allows AI content, with clear quality restrictions. |
+| [ACMP-3 — Moderate Restriction Protocol](protocols/ACMP-3/README.md) | Selectively restricts specified categories or involvement types. |
+| [ACMP-4 — Strong Restriction Protocol](protocols/ACMP-4/README.md) | Prohibits AIC, leaves room for AIA, and restricts or prohibits AI discussion. |
+| [ACMP-5 — Prohibitive Protocol](protocols/ACMP-5/README.md) | Prohibits AIC and AIA, with strict restrictions or bans on AI discussion. |
+
+All families must follow the five fundamental principles. The variants are preliminary and may be refined. No final protocol text or adoption license has been approved.
+
 ## Project roadmap
 
 | Phase | Scope | Status |
 | --- | --- | --- |
 | 1 | Foundation, scope and fundamental principles | Initial draft |
 | 2 | Classification and terminology | Initial draft |
-| 3 | Standard protocol variants and restriction levels | Planned |
+| 3 | Standard protocol variants and restriction levels | Initial draft |
 | 4 | Optional modules and compatibility | Planned |
 | 5 | Moderation, evidence and appeals | Planned |
 | 6 | Practical case testing | Planned |
 | 7 | Public consultation and revisions | Planned |
 | 8 | Stable v1.0 specification | Planned |
 
-The number and exact rules of the future protocol variants are not yet fixed. No official website is currently planned for this initial stage; GitHub is the primary publication and discussion venue.
+Five initial protocol families are defined; their detailed rules remain open to revision. No official website is currently planned for this initial stage; GitHub is the primary publication and discussion venue.
 
 ## Participation
 
