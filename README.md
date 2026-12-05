@@ -4,7 +4,17 @@ English | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md)
 
 An open, standardized, and freely adoptable framework for AI content governance across online communities.
 
-**Status: v0.1.0-draft — Phase 1–4 foundation, classification, protocol families and optional clauses.** This is a working draft, not a finalized or officially recognized standard.
+**Status: v0.1.0-draft — Open for public feedback.** This is a working draft, not a finalized or officially recognized standard.
+
+## Why ACMP was created
+
+I started ACMP because I believe many online community administrators simply want to prevent their communities from being overwhelmed by low-quality, mass-produced AI content, yet may find it difficult to write clear and practical AI content rules.
+
+Vague or overly broad restrictions can unintentionally affect legitimate human-created works, AI-assisted projects, or ordinary discussions about AI. At the same time, communities should remain free to restrict AI content according to their own needs.
+
+Inspired by the standardized adoption model of open-source licenses, I hope to provide a set of simple, publicly available and freely adoptable AI content management protocols. Administrators should be able to choose a suitable policy rather than write one from scratch, and community members should be able to understand its boundaries.
+
+The goal is not to promote or oppose AI, but to make AI content management simpler, clearer, fairer and more practical. Feedback from community administrators and members is welcome, regardless of their views on AI.
 
 ## What is ACMP?
 
@@ -57,21 +67,6 @@ All families must follow the five fundamental principles to qualify as official 
 ## Optional clauses
 
 [F — Frequency Limit and S — Separation](modules/README.md) are the only optional clauses. They may be combined within the base protocol's permitted scope. Community penalties and appeals remain outside ACMP's scope. Verified violations of Principle V by adopting administrators result in loss of official support under the [Terms of Service](TERMS.md), without affecting license rights.
-
-## Project roadmap
-
-| Phase | Scope | Status |
-| --- | --- | --- |
-| 1 | Foundation, scope and fundamental principles | Initial draft |
-| 2 | Classification and terminology | Initial draft |
-| 3 | Standard protocol variants and restriction levels | Initial draft |
-| 4 | Optional modules and compatibility | Initial draft |
-| 5 | Community enforcement and appeals (outside ACMP scope) | Removed from scope |
-| 6 | Practical case testing | Planned |
-| 7 | Public consultation and revisions | Planned |
-| 8 | Stable v1.0 specification | Planned |
-
-Five initial protocol families are defined; their detailed rules remain open to revision. No official website is currently planned for this initial stage; GitHub is the primary publication and discussion venue.
 
 ## Participation
 
