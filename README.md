@@ -52,7 +52,7 @@ See [Classification and terminology](CLASSIFICATION.md) for definitions and exam
 | [ACMP-4 — Strong Restriction Protocol](protocols/ACMP-4/README.md) | Prohibits AIC, leaves room for AIA, and restricts or prohibits AI discussion. |
 | [ACMP-5 — Prohibitive Protocol](protocols/ACMP-5/README.md) | Prohibits AIC and AIA, with strict restrictions or bans on AI discussion. |
 
-All families must follow the five fundamental principles. The variants are preliminary and may be refined. No final protocol text or adoption license has been approved.
+All families must follow the five fundamental principles to qualify as official ACMP protocols. The variants are preliminary and may be refined.
 
 ## Project roadmap
 
@@ -73,6 +73,10 @@ Five initial protocol families are defined; their detailed rules remain open to 
 
 Suggestions, real-world moderation cases, terminology improvements, and translations are welcome through [Issues](https://github.com/Evan-Windproof/ACMP/issues) and pull requests. Please focus on the merits of the proposed rules rather than individual communities or AI vendors.
 
-ACMP is intended to be free to adopt. The formal document license and adoption terms are pending a maintainer decision; no final copyright license is asserted by this draft.
+## License and terms of service
+
+ACMP repository documentation and protocol texts are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE), SPDX: `CC-BY-4.0`. They may be used, shared and modified free of charge, including commercially, subject to the license. Attribution and indication of changes are required when sharing as specified by the license.
+
+The [ACMP Terms of Service](TERMS.md) separately govern official listing and free support. Only officially listed protocols, adopted consistently with their provisions and the five fundamental principles, qualify for official support. Independently modified or unlisted protocols do not qualify unless officially listed in their own right. Permitted configuration is not modification. These support conditions do not limit the copyright permissions granted by CC BY 4.0.
 
 Project initiated by [Evan Windproof](https://github.com/Evan-Windproof).
