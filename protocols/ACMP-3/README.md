@@ -17,4 +17,4 @@ All five [fundamental principles](../../PRINCIPLES.md) are mandatory. Use the [c
 
 ## Adoption
 
-Before adopting this draft, publicly specify the covered channels, effective date, any optional conditions, exceptions, moderation criteria and review process. Custom conditions must remain consistent with this protocol's defining restrictions and the five fundamental principles. Detailed modules, evidence procedures and sanctions are reserved for later phases.
+Before adopting this draft, publicly specify the covered channels, effective date, permitted conditions and exceptions. Only the official [F and S clauses](../../modules/README.md) may be added within their compatible scope; authorized configuration is not modification. Community penalties, enforcement procedures and appeals are determined by the community, not ACMP. Principle V remains mandatory. See the [Terms of Service](../../TERMS.md) for official support eligibility.

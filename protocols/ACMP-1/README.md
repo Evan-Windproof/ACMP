@@ -7,7 +7,7 @@ English | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | [H
 ## Scope and rules
 
 - Allow all G1–G5 AIC and AIA content, and R1–R3 discussion, subject to ordinary community rules and clearly defined administrative conditions.
-- Communities may require AI-created content to carry an AI label and may set reasonable publication frequency limits to prevent flooding. Any requirements must be disclosed in advance.
+- Communities may require AI-created content to carry an AI label and may adopt F to set reasonable publication frequency limits to prevent flooding. Any requirements must be disclosed in advance.
 - Do not prohibit a category solely because it involves AI.
 
 ## Fundamental requirements
@@ -16,4 +16,4 @@ All five [fundamental principles](../../PRINCIPLES.md) are mandatory. Use the [c
 
 ## Adoption
 
-Before adopting this draft, publicly specify the covered channels, effective date, any optional conditions, exceptions, moderation criteria and review process. Custom conditions must remain consistent with this protocol's defining restrictions and the five fundamental principles. Detailed modules, evidence procedures and sanctions are reserved for later phases.
+Before adopting this draft, publicly specify the covered channels, effective date, permitted conditions and exceptions. Only the official [F and S clauses](../../modules/README.md) may be added within their compatible scope; authorized configuration is not modification. Community penalties, enforcement procedures and appeals are determined by the community, not ACMP. Principle V remains mandatory. See the [Terms of Service](../../TERMS.md) for official support eligibility.
