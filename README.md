@@ -64,7 +64,7 @@ See [Classification and terminology](CLASSIFICATION.md) for definitions and exam
 | [ACMP-2 — Weak Restriction Protocol](protocols/ACMP-2/README.md) | Generally allows AI content, with clear quality restrictions. |
 | [ACMP-3 — Moderate Restriction Protocol](protocols/ACMP-3/README.md) | Selectively restricts specified categories or involvement types. |
 | [ACMP-4 — Strong Restriction Protocol](protocols/ACMP-4/README.md) | Prohibits AIC, leaves room for AIA, and restricts or prohibits AI discussion. |
-| [ACMP-5 — Prohibitive Protocol](protocols/ACMP-5/README.md) | Prohibits AIC and AIA, with strict restrictions or bans on AI discussion. |
+| [ACMP-5 — Strict Restriction Protocol](protocols/ACMP-5/README.md) | Prohibits AIC and AIA, with strict restrictions or bans on AI discussion. |
 
 All families must follow the five fundamental principles to qualify as official ACMP protocols. The variants are preliminary and may be refined.
 

@@ -1,4 +1,4 @@
-# ACMP-5 — 禁止协议
+# ACMP-5 — 严格限制协议
 
 [English](README.md) | 简体中文 | [繁體中文](README.zh-TW.md) | [首页](../../README.zh-CN.md)
 

@@ -1,4 +1,4 @@
-# ACMP-5 — Prohibitive Protocol
+# ACMP-5 — Strict Restriction Protocol
 
 English | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | [Home](../../README.md)
 

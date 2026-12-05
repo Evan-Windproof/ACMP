@@ -64,7 +64,7 @@ AI 参与程度只分为两种：**AI 创作内容（AIC）**，由 AI 负责核
 | [ACMP-2 — 弱限制协议](protocols/ACMP-2/README.zh-CN.md) | 基本允许 AI 内容，限制符合明确标准的低质量内容。 |
 | [ACMP-3 — 一般限制协议](protocols/ACMP-3/README.zh-CN.md) | 选择性限制指定领域或参与类型。 |
 | [ACMP-4 — 强限制协议](protocols/ACMP-4/README.zh-CN.md) | 禁止 AIC，保留部分 AIA，限制或禁止 AI 讨论。 |
-| [ACMP-5 — 禁止协议](protocols/ACMP-5/README.zh-CN.md) | 禁止 AIC 与 AIA，严格限制或禁止 AI 讨论。 |
+| [ACMP-5 — 严格限制协议](protocols/ACMP-5/README.zh-CN.md) | 禁止 AIC 与 AIA，严格限制或禁止 AI 讨论。 |
 
 五种协议均须遵守五大基本原则，方可作为 ACMP 正式收录协议。当前仅为初稿，后续仍可打磨。
 
