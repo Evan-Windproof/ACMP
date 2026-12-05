@@ -76,6 +76,6 @@ The notation G2-AIC means an AI-created image; G4-AIA means AI-assisted programm
 
 ## 6. Practical enforceability
 
-ACMP prioritizes classifications that ordinary moderators and users can reasonably understand and apply. Moderators should distinguish what is known from what is merely suspected and must not treat uncertainty alone as evidence of prohibited AI use. Detailed moderation evidence, review, disclosure requirements and sanctions will be addressed in later phases.
+ACMP prioritizes classifications that ordinary moderators and users can reasonably understand and apply. Moderators should distinguish what is known from what is merely suspected and must not treat uncertainty alone as evidence of prohibited AI use. Community penalties and appeals are outside ACMP's scope; Principle V's recognition of reliable human creation evidence remains mandatory.
 
 See [Fundamental Principles](PRINCIPLES.md).

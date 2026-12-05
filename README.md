@@ -4,7 +4,7 @@ English | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md)
 
 An open, standardized, and freely adoptable framework for AI content governance across online communities.
 
-**Status: v0.1.0-draft — Phase 1–3 foundation, classification and protocol families.** This is a working draft, not a finalized or officially recognized standard.
+**Status: v0.1.0-draft — Phase 1–4 foundation, classification, protocol families and optional clauses.** This is a working draft, not a finalized or officially recognized standard.
 
 ## What is ACMP?
 
@@ -54,6 +54,10 @@ See [Classification and terminology](CLASSIFICATION.md) for definitions and exam
 
 All families must follow the five fundamental principles to qualify as official ACMP protocols. The variants are preliminary and may be refined.
 
+## Optional clauses
+
+[F — Frequency Limit and S — Separation](modules/README.md) are the only optional clauses. They may be combined within the base protocol's permitted scope. Community penalties and appeals remain outside ACMP's scope. Verified violations of Principle V by adopting administrators result in loss of official support under the [Terms of Service](TERMS.md), without affecting license rights.
+
 ## Project roadmap
 
 | Phase | Scope | Status |
@@ -61,8 +65,8 @@ All families must follow the five fundamental principles to qualify as official 
 | 1 | Foundation, scope and fundamental principles | Initial draft |
 | 2 | Classification and terminology | Initial draft |
 | 3 | Standard protocol variants and restriction levels | Initial draft |
-| 4 | Optional modules and compatibility | Planned |
-| 5 | Moderation, evidence and appeals | Planned |
+| 4 | Optional modules and compatibility | Initial draft |
+| 5 | Community enforcement and appeals (outside ACMP scope) | Removed from scope |
 | 6 | Practical case testing | Planned |
 | 7 | Public consultation and revisions | Planned |
 | 8 | Stable v1.0 specification | Planned |

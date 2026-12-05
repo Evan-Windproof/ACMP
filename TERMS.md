@@ -14,7 +14,7 @@ Any person, organization, forum, social platform or other community may use, cop
 
 An officially listed protocol is a standard protocol published by the ACMP project and included in its official protocol directory ([protocols/](protocols/)). Official listing and support are distinct from copyright permission.
 
-Any independently altered version of an officially listed protocol, including versions with added, removed or rewritten provisions, is no longer itself an officially listed ACMP protocol unless separately accepted for listing. Choosing settings or options expressly permitted by the original protocol does not count as modification.
+Any independently altered version of an officially listed protocol, including versions with added, removed or rewritten provisions, is no longer itself an officially listed ACMP protocol unless separately accepted for listing. Choosing settings or options expressly permitted by the original protocol, including compatible [F and S clauses](modules/README.md), does not count as modification.
 
 The current listed versions are drafts, not finalized standards.
 
@@ -41,6 +41,10 @@ The ACMP project does not provide official support for:
 4. Policies that claim to adopt ACMP but are inconsistent with the adopted protocol in practice.
 
 Being free, public or derived from ACMP does not automatically confer official support eligibility.
+
+### Official support blacklist
+
+An administrator adopting ACMP who is verified to have violated Principle V by classifying an independently human-created imitation as AIC or AIA despite authentic, sufficient evidence of human creation shall be placed on the ACMP official support blacklist and shall no longer receive official assistance. The decision must be based on verified evidence rather than an unsupported accusation. The blacklist concerns support eligibility only; it does not revoke CC BY 4.0 rights, prohibit use or modification of ACMP, or impose community penalties. No personal identifying information needs to be published. ACMP does not decide community sanctions or appeals.
 
 ## 5. Derivative protocols
 

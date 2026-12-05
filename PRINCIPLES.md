@@ -36,9 +36,9 @@ The adopted standalone AI policy must identify:
 - The core content and content categories covered, including whether AI-related discussion is regulated.
 - The restricted involvement types and actions, applicable conditions, and exceptions.
 - The affected channels, boards, submission contexts, policy version, and effective date, including treatment of earlier posts.
-- The grounds and procedure for moderation decisions and the available means of review or appeal.
+- The grounds for classifying content under the adopted AI policy.
 
-Broad wording such as "anything related to AI is forbidden" is insufficient without defining its scope and application. A moderator should not infer a violation solely from appearance, suspicion or an uncertain classification. Detailed evidence and appeal procedures are reserved for later phases.
+Broad wording such as "anything related to AI is forbidden" is insufficient without defining its scope and application. A moderator should not infer a violation solely from appearance, suspicion or an uncertain classification. Community penalties, moderation procedures and appeals are determined by the community, not ACMP.
 
 ## IV. Freedom of reference
 
