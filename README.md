@@ -8,13 +8,17 @@ An open, standardized, and freely adoptable framework for AI content governance 
 
 ## Why ACMP was created
 
-I started ACMP because I believe many online community administrators simply want to prevent their communities from being overwhelmed by low-quality, mass-produced AI content, yet may find it difficult to write clear and practical AI content rules.
+In an era of rapidly advancing artificial intelligence, the ways we produce and create are undergoing profound changes. Projects that once might have taken a small team several months to complete can now, in some cases, be accomplished by a single person with the help of AI in just a few hours. Yet alongside these significant productivity gains, large volumes of low-quality, mass-produced content have emerged, presenting new challenges for online community moderation.
 
-Vague or overly broad restrictions can unintentionally affect legitimate human-created works, AI-assisted projects, or ordinary discussions about AI. At the same time, communities should remain free to restrict AI content according to their own needs.
+I believe the time has come to establish a formal, clear, and standardized framework for AI content management.
 
-Inspired by the standardized adoption model of open-source licenses, I hope to provide a set of simple, publicly available and freely adoptable AI content management protocols. Administrators should be able to choose a suitable policy rather than write one from scratch, and community members should be able to understand its boundaries.
+Vague or overly broad restrictions may unintentionally affect legitimate human-created works, AI-assisted creative projects, and ordinary discussions about AI. At the same time, we should respect the autonomy of each community, allowing it to determine its own level of restrictions on AI content according to its purpose and practical needs.
 
-The goal is not to promote or oppose AI, but to make AI content management simpler, clearer, fairer and more practical. Feedback from community administrators and members is welcome, regardless of their views on AI.
+However, not every community administrator knows how to formulate reasonable, clear, and practical AI content management rules.
+
+Inspired by the standardized adoption model of open-source licenses, I hope to establish a set of simple, publicly available, and freely adoptable AI Content Management Protocols (ACMP), enabling community administrators to choose a protocol that suits their needs rather than write rules from scratch, while helping community members clearly understand the boundaries of acceptable conduct.
+
+The purpose of ACMP is neither to promote nor to oppose AI, but to make AI content management more standardized, transparent, fair, and easy to implement while respecting community autonomy and creative freedom.
 
 ## What is ACMP?
 
