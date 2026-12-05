@@ -14,13 +14,16 @@ Communities should be able to choose whether and how to restrict AI content. ACM
 
 An adopted AI Content Management Protocol should be published as a standalone policy, separate from ordinary community rules. General rules on spam, harassment, privacy, infringement, and other misconduct remain applicable. ACMP is a community governance framework, not a copyright license, law, or network communication protocol.
 
-## Three fundamental principles
+## Five fundamental principles
 
 All ACMP protocols must respect:
 
 1. **Separation of core content and hosting platforms.** Regulate the core content being shared, not the tools or platforms that merely host, display, or distribute it.
 2. **Non-discrimination and technological neutrality.** Do not impose discriminatory restrictions based on who creates content or which AI product is used.
 3. **Clear boundaries.** Define what is regulated, which conduct is restricted, where and when the rules apply, and how decisions are made.
+
+4. **Freedom of reference.** Communities may restrict publication of AI-generated content, but must not prohibit using it as a reference.
+5. **Recognition of human creation.** Works independently created by humans must not be classified as AI content solely because they imitate AI-generated works, particularly when supported by reliable creation records.
 
 See [Fundamental Principles](PRINCIPLES.md).
 

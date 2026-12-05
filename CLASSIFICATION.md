@@ -47,6 +47,8 @@ AI assistance with hosting, submitting or publishing a finished human-created wo
 
 For cases where both humans and AI perform substantial core creative work, or reliable information is insufficient, the draft leaves the determination unresolved pending further clarification. "Undetermined" is a decision status, not a third involvement type or proof of a violation.
 
+Merely consulting AI-generated works or independently imitating their style does not place a human-created work in G or AIA. Direct incorporation or modification of generated material must be assessed separately. Reliable creation videos or software operation records establishing independent human creation must be respected; resemblance to AI output or detector results alone cannot establish AI involvement. See Principles IV and V.
+
 ## 5. Applying the classifications
 
 1. Identify the core content, separating it from carriers and publication tools.
@@ -68,6 +70,8 @@ The notation G2-AIC means an AI-created image; G4-AIA means AI-assisted programm
 | AI solves an arithmetic problem | G5-AIC |
 | Human-created work uploaded with AI assistance only | No G label solely because of uploading |
 | Human-researched archive on an AI-built website, presented for its historical research | No G label solely because of the website; classify the research itself |
+| Human independently draws a close imitation of an AI image, with reliable creation records | No G label solely because of resemblance or reference |
+| AI-generated image with minor human edits | G2-AIC |
 | Ordinary human-created work unrelated to AI | Outside G and R |
 
 ## 6. Practical enforceability

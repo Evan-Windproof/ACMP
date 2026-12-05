@@ -2,7 +2,7 @@
 
 English | [简体中文](PRINCIPLES.zh-CN.md) | [繁體中文](PRINCIPLES.zh-TW.md) | [Home](README.md)
 
-Version: v0.1.0-draft. The three principles below are mandatory design requirements for future ACMP protocols and their implementation. A protocol or optional module must not override them.
+Version: v0.1.0-draft. The five principles below are mandatory design requirements for future ACMP protocols and their implementation. A protocol or optional module must not override them.
 
 ## I. Separation of core content and hosting platforms
 
@@ -39,6 +39,24 @@ The adopted standalone AI policy must identify:
 - The grounds and procedure for moderation decisions and the available means of review or appeal.
 
 Broad wording such as "anything related to AI is forbidden" is insufficient without defining its scope and application. A moderator should not infer a violation solely from appearance, suspicion or an uncertain classification. Detailed evidence and appeal procedures are reserved for later phases.
+
+## IV. Freedom of reference
+
+A community may restrict or prohibit the publication of AI-generated content, but must not prohibit creators from consulting such content as a reference, learning material or source of inspiration.
+
+- Merely referring to AI-generated content does not constitute AI creative involvement in the resulting work.
+- Creators may independently reproduce or imitate its style, composition, colors or technical ideas.
+- Directly copying, embedding or modifying generated material is not automatically mere reference; assess the actual core content under the applicable classification.
+- This principle does not exempt creators from independently applicable copyright or other legal obligations.
+
+## V. Recognition of human creation
+
+A work must not be classified as AI-created or AI-assisted solely because its style, appearance or resemblance to AI-generated content suggests AI use.
+
+- Where authentic, sufficient creation records establish that the relevant core content was independently created by a human, moderators must recognize it as human-created and must not classify it as AI content without reliable contrary evidence.
+- Relevant evidence may include creation videos, software operation records, original project files, drafts, intermediate versions or version-control history. Evidence must correspond to the work and establish the creation process, not merely show later editing.
+- AI detector results or stylistic impressions alone must not override valid evidence of human creation.
+- Complete creation recordings must not be a universal prerequisite for publishing human-created works. Absence of a recording alone does not establish AI involvement.
 
 ## Application
 
