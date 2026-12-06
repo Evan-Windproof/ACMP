@@ -56,7 +56,7 @@ The groups may overlap: a human-written AI news article is R1, while an AI-writt
 
 See [Classification and terminology](CLASSIFICATION.md) for definitions and examples.
 
-## Five protocol families
+## Five restriction levels
 
 | Protocol | Initial scope |
 | --- | --- |
@@ -66,7 +66,13 @@ See [Classification and terminology](CLASSIFICATION.md) for definitions and exam
 | [ACMP-4 — Strong Restriction Protocol](protocols/ACMP-4/README.md) | Prohibits AIC, leaves room for AIA, and restricts or prohibits AI discussion. |
 | [ACMP-5 — Strict Restriction Protocol](protocols/ACMP-5/README.md) | Prohibits AIC and AIA, with strict restrictions or bans on AI discussion. |
 
-All families must follow the five fundamental principles to qualify as official ACMP protocols. The variants are preliminary and may be refined.
+These five preliminary level descriptions classify protocols by restriction level; they are not themselves the list of released standard protocols. All officially listed protocols must follow the five fundamental principles.
+
+## Officially listed protocols
+
+| Protocol | Level | Summary |
+| --- | --- | --- |
+| [ORS v1.0](protocols/ORS-v1.0/README.md) | Level 2 — Weak Restriction | Allows all AI content categories; prohibits mass-generated spam and deliberate fabrication. |
 
 ## Optional clauses
 
