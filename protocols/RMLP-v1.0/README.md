@@ -45,6 +45,10 @@ This protocol complies with the five [ACMP fundamental principles](../../PRINCIP
 
 Specific penalties, moderation procedures, and appeals are determined by each community.
 
+## 5. Even the strictest protocol must have limits
+
+Even the strictest AI content restriction protocol must have limits. The five ACMP fundamental principles must be upheld without exception.
+
 ---
 
 Optional [F and S clauses](../../modules/README.md) may be adopted only for the content expressly permitted by Section 2 and within their compatible scope. For support eligibility, see the [Terms of Service](../../TERMS.md). Licensed under [CC BY 4.0](../../LICENSE).

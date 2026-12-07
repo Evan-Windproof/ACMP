@@ -31,6 +31,10 @@ AI 內容偵測工具的結果、文章風格、程式碼風格或視覺風格�
 
 社群的具體處罰措施、管理執行程序及申訴機制，由社群自行決定。
 
+5. 再嚴格的協議也應當有底線
+
+再嚴格的 AI 內容限制協議也應當有底線，必須遵守 ACMP 五大基本原則，不得例外。
+
 ---
 
 僅可對第 2 條明確允許的內容，在相容範圍內採用 F、S 附加條款 (https://github.com/Evan-Windproof/ACMP/blob/main/modules/README.zh-TW.md)。官方支援資格見服務條款 (https://github.com/Evan-Windproof/ACMP/blob/main/TERMS.zh-TW.md)。採用 CC BY 4.0 (https://github.com/Evan-Windproof/ACMP/blob/main/LICENSE) 授權。
