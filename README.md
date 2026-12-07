@@ -88,6 +88,6 @@ Suggestions, real-world moderation cases, terminology improvements, and translat
 
 ACMP repository documentation and protocol texts are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE), SPDX: `CC-BY-4.0`. They may be used, shared and modified free of charge, including commercially, subject to the license. Attribution and indication of changes are required when sharing as specified by the license.
 
-The [ACMP Terms of Service](TERMS.md) separately govern official listing and free support. Only officially listed protocols, adopted consistently with their provisions and the five fundamental principles, qualify for official support. Independently modified or unlisted protocols do not qualify unless officially listed in their own right. Permitted configuration is not modification. These support conditions do not limit the copyright permissions granted by CC BY 4.0.
+The [ACMP Terms of Service](TERMS.md) separately govern official listing and free support. Only officially listed protocols, adopted consistently with their provisions and the five fundamental principles, qualify for official support. Independently modified or unlisted protocols do not qualify unless officially listed in their own right. Permitted configuration and [authorized text adaptation](modules/README.md#protocol-text-adaptation) are not substantive modifications. These support conditions do not limit the copyright permissions granted by CC BY 4.0.
 
 Project initiated by [Evan Windproof](https://github.com/Evan-Windproof).

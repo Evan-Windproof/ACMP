@@ -4,6 +4,10 @@ English | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | [H
 
 Version: v0.1.0-draft. F and S are the only optional standard clauses. They apply only to content permitted by the base protocol.
 
+## Protocol text adaptation
+
+Community owners, group owners and administrators may adapt generic terms in officially listed protocols to their actual setting, including but not limited to “community”, “forum”, “group”, “board”, “channel”, “user” and “administrator”. For example, “in the community” may become “in this group” or “on this forum”. Such adaptations must not change the substantive meaning, scope of governance, restriction level or the five fundamental principles. Compliant adaptations are authorized text adaptations, not substantive modifications, and do not affect official listing status or eligibility for official support. The applicable CC BY 4.0 attribution and modification disclosure requirements still apply. This permission applies to all officially listed protocols regardless of whether F or S is adopted.
+
 ## F — Frequency Limit
 
 F permits reasonable publication limits. Publicly specify the content categories, involvement types (where applicable), maximum number of submissions per member, and counting period. Limits must be non-discriminatory and must not amount to a ban (for example, a zero limit). Example: at most three G2-AIC submissions per member per day.

@@ -16,6 +16,10 @@ An officially listed protocol is a standard protocol published by the ACMP proje
 
 Any independently altered version of an officially listed protocol, including versions with added, removed or rewritten provisions, is no longer itself an officially listed ACMP protocol unless separately accepted for listing. Choosing settings or options expressly permitted by the original protocol, including compatible [F and S clauses](modules/README.md), does not count as modification.
 
+### Protocol text adaptation
+
+Community owners, group owners and administrators may adapt generic terms in officially listed protocols to their actual setting, including but not limited to “community”, “forum”, “group”, “board”, “channel”, “user” and “administrator”. For example, “in the community” may become “in this group” or “on this forum”. Such adaptations must not change the substantive meaning, scope of governance, restriction level or the five fundamental principles. Compliant adaptations are authorized text adaptations, not substantive modifications, and do not affect official listing status or eligibility for official support. The applicable CC BY 4.0 attribution and modification disclosure requirements still apply. This permission applies to all officially listed protocols regardless of whether F or S is adopted.
+
 The five ACMP restriction-level descriptions remain drafts. The released, officially listed protocols are identified in the [official protocol list](README.md#officially-listed-protocols). Official listing does not imply external recognition of ACMP.
 
 ## 3. Free support
