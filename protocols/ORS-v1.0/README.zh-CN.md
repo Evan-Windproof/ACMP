@@ -6,6 +6,14 @@
 
 ORS 的名称源自独立中英双语匿名论坛 [Orfrums](https://orfrums.evanwindproof.top/)。本协议由该论坛的 AI 内容管理规则改造而来，旨在为其他社区提供一份可直接采用的通用协议。ORS v1.0 是 ACMP 首份拥有独立名称的正式收录协议。
 
+## 获取可直接复制的协议正文
+
+[English](ORS-v1.0.txt) | [简体中文](ORS-v1.0.zh-CN.txt) | [繁體中文](ORS-v1.0.zh-TW.txt)
+
+直接打开原始文本: [English](https://raw.githubusercontent.com/Evan-Windproof/ACMP/main/protocols/ORS-v1.0/ORS-v1.0.txt) | [简体中文](https://raw.githubusercontent.com/Evan-Windproof/ACMP/main/protocols/ORS-v1.0/ORS-v1.0.zh-CN.txt) | [繁體中文](https://raw.githubusercontent.com/Evan-Windproof/ACMP/main/protocols/ORS-v1.0/ORS-v1.0.zh-TW.txt)
+
+打开纯文本版本，使用 GitHub 的复制原始文件或下载原始文件功能即可。纯文本保留完整七条规定，不含语言切换及项目介绍。
+
 ## 1. AI 内容基本原则
 
 允许使用人工智能（AI）工具进行辅助创作或直接创作。

@@ -6,6 +6,14 @@ English | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | [H
 
 ORS takes its name from [Orfrums](https://orfrums.evanwindproof.top/), an independent bilingual anonymous forum. It was adapted from the forum's AI content management rules into a reusable policy for other communities. ORS v1.0 is the first independently named protocol officially listed by ACMP.
 
+## Copy-ready protocol text
+
+[English](ORS-v1.0.txt) | [简体中文](ORS-v1.0.zh-CN.txt) | [繁體中文](ORS-v1.0.zh-TW.txt)
+
+Raw text: [English](https://raw.githubusercontent.com/Evan-Windproof/ACMP/main/protocols/ORS-v1.0/ORS-v1.0.txt) | [简体中文](https://raw.githubusercontent.com/Evan-Windproof/ACMP/main/protocols/ORS-v1.0/ORS-v1.0.zh-CN.txt) | [繁體中文](https://raw.githubusercontent.com/Evan-Windproof/ACMP/main/protocols/ORS-v1.0/ORS-v1.0.zh-TW.txt)
+
+Open the plain-text version and use GitHub's Copy raw file or Download raw file control. The text contains all seven clauses, with no navigation or project introduction.
+
 ## 1. Fundamental principles for AI content
 
 The use of artificial intelligence (AI) tools for assisted or direct creation is permitted.
