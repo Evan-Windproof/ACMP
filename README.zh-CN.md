@@ -72,6 +72,7 @@ AI 参与程度只分为两种：**AI 创作内容（AIC）**，由 AI 负责核
 
 | 协议 | 所属等级 | 简介 |
 | --- | --- | --- |
+| [PMLR v1.0](protocols/PMLR-v1.0/README.zh-CN.md) | Level 1 — 宽松 | 允许所有 AI 内容种类，不强制声明 AI 使用情况。 |
 | [ORS v1.0](protocols/ORS-v1.0/README.zh-CN.md) | Level 2 — 弱限制 | 允许所有 AI 内容种类，禁止批量垃圾内容与故意造假。 |
 | [RMLP v1.0](protocols/RMLP-v1.0/README.zh-CN.md) | Level 5 — 严格限制 | 禁止 AI 创作、辅助创作及相关内容，仅保留翻译与搜索结果等明确例外。 |
 

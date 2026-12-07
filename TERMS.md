@@ -16,7 +16,7 @@ An officially listed protocol is a standard protocol published by the ACMP proje
 
 Any independently altered version of an officially listed protocol, including versions with added, removed or rewritten provisions, is no longer itself an officially listed ACMP protocol unless separately accepted for listing. Choosing settings or options expressly permitted by the original protocol, including compatible [F and S clauses](modules/README.md), does not count as modification.
 
-The five ACMP restriction-level descriptions are drafts, not finalized standards. [ORS v1.0](protocols/ORS-v1.0/README.md) is a released, officially listed protocol. Official listing does not imply external recognition of ACMP.
+The five ACMP restriction-level descriptions remain drafts. The released, officially listed protocols are identified in the [official protocol list](README.md#officially-listed-protocols). Official listing does not imply external recognition of ACMP.
 
 ## 3. Free support
 

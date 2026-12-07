@@ -1,0 +1,22 @@
+PMLR v1.0 — Level 1
+
+1. Fundamental principles
+
+All forms of AI-created content (AIC), AI-assisted content (AIA), and AI-related content (R) may be published in the community.
+
+2. Disclosure of AI use
+
+The protocol imposes no restrictions on content solely because of its AI involvement or category, and does not require users to disclose AI creation or AI-assisted creation.
+
+3. Supplementary provisions
+
+The five ACMP fundamental principles (https://github.com/Evan-Windproof/ACMP/blob/main/PRINCIPLES.md) must be observed. Ordinary community rules remain applicable, but must not be used to circumvent this protocol.
+
+Specific penalties, moderation procedures, and appeals are determined by each community.
+
+---
+
+Optional F and S clauses (https://github.com/Evan-Windproof/ACMP/blob/main/modules/README.md) may be adopted within their compatible scope. For support eligibility, see the Terms of Service (https://github.com/Evan-Windproof/ACMP/blob/main/TERMS.md). Licensed under CC BY 4.0 (https://github.com/Evan-Windproof/ACMP/blob/main/LICENSE).
+
+Author: Evan Windproof (ACMP project)
+Source: https://github.com/Evan-Windproof/ACMP/tree/main/protocols/PMLR-v1.0

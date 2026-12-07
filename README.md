@@ -72,6 +72,7 @@ These five preliminary level descriptions classify protocols by restriction leve
 
 | Protocol | Level | Summary |
 | --- | --- | --- |
+| [PMLR v1.0](protocols/PMLR-v1.0/README.md) | Level 1 — Permissive | Allows all AI content categories without mandatory AI disclosure. |
 | [ORS v1.0](protocols/ORS-v1.0/README.md) | Level 2 — Weak Restriction | Allows all AI content categories; prohibits mass-generated spam and deliberate fabrication. |
 | [RMLP v1.0](protocols/RMLP-v1.0/README.md) | Level 5 — Strict Restriction | Prohibits AIC, AIA and AI-related content, with narrow translation and search-result exceptions. |
 

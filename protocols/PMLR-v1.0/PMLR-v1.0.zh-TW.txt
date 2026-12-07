@@ -1,0 +1,22 @@
+PMLR v1.0 — Level 1
+
+1. 基本原則
+
+允許在社群內發布任何形式的 AI 創作內容（AIC）、AI 輔助創作內容（AIA）及 AI 相關內容（R）。
+
+2. AI 使用說明
+
+本協議不因內容涉及 AI 或所屬 AI 內容種類而對其施加限制，不強制要求使用者聲明 AI 創作或 AI 輔助創作。
+
+3. 補充規定
+
+必須遵守人工智慧內容管理協議（ACMP）的五大基本原則 (https://github.com/Evan-Windproof/ACMP/blob/main/PRINCIPLES.zh-TW.md)。一般社群規則仍然適用，但不得藉此規避本協議。
+
+社群的具體處罰措施、管理執行程序及申訴機制，由社群自行決定。
+
+---
+
+可在相容範圍內採用 F、S 附加條款 (https://github.com/Evan-Windproof/ACMP/blob/main/modules/README.zh-TW.md)。官方支援資格見服務條款 (https://github.com/Evan-Windproof/ACMP/blob/main/TERMS.zh-TW.md)。採用 CC BY 4.0 (https://github.com/Evan-Windproof/ACMP/blob/main/LICENSE) 授權。
+
+作者：Evan Windproof（ACMP 專案）
+來源：https://github.com/Evan-Windproof/ACMP/tree/main/protocols/PMLR-v1.0
