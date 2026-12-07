@@ -82,9 +82,11 @@ AI 参与程度只分为两种：**AI 创作内容（AIC）**，由 AI 负责核
 
 [F — 频率限制与 S — 分区管理](modules/README.zh-CN.md)是仅有的两种可选附加条款，可在基础协议允许的范围内组合。社区处罚与申诉不属于 ACMP 管辖范围。经核实违反第五原则的采用者管理员将依据[服务条款](TERMS.zh-CN.md)失去官方支持资格，但版权许可权利不受影响。
 
-## 参与项目
+## 参与项目与协议投稿
 
-欢迎通过 [Issues](https://github.com/Evan-Windproof/ACMP/issues) 和 Pull Requests 提出建议、实际管理案例、术语改进及翻译贡献。讨论应聚焦规则本身，不针对具体社区或 AI 厂商。
+任何个人或组织均可免费投稿全新协议或衍生协议。审核标准及投稿流程详见[投稿与贡献指南](CONTRIBUTING.zh-CN.md)。
+
+完整协议及文档纠错通过 [Pull Requests](https://github.com/Evan-Windproof/ACMP/pulls) 提交；协议构想、改进建议及逻辑漏洞通过 [Issues](https://github.com/Evan-Windproof/ACMP/issues/new/choose) 提交。审核不设固定处理期限。讨论应聚焦规则本身，不针对具体社区或 AI 厂商。
 
 ## 许可证与服务条款
 

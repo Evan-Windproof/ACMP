@@ -82,9 +82,11 @@ These five preliminary level descriptions classify protocols by restriction leve
 
 [F — Frequency Limit and S — Separation](modules/README.md) are the only optional clauses. They may be combined within the base protocol's permitted scope. Community penalties and appeals remain outside ACMP's scope. Verified violations of Principle V by adopting administrators result in loss of official support under the [Terms of Service](TERMS.md), without affecting license rights.
 
-## Participation
+## Participation and protocol submissions
 
-Suggestions, real-world moderation cases, terminology improvements, and translations are welcome through [Issues](https://github.com/Evan-Windproof/ACMP/issues) and pull requests. Please focus on the merits of the proposed rules rather than individual communities or AI vendors.
+Anyone may submit new or derivative protocols free of charge. See the [contribution and submission guide](CONTRIBUTING.md) for review criteria and the submission process.
+
+Submit complete protocols and documentation corrections through [Pull Requests](https://github.com/Evan-Windproof/ACMP/pulls). Submit protocol ideas, feedback and logical conflicts through [Issues](https://github.com/Evan-Windproof/ACMP/issues/new/choose). There is no fixed review deadline. Please focus on the rules themselves rather than individual communities or AI vendors.
 
 ## License and terms of service
 

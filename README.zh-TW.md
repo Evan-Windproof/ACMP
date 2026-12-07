@@ -82,9 +82,11 @@ AI 參與程度只分為兩種：**AI 創作內容（AIC）**，由 AI 負責核
 
 [F — 頻率限制與 S — 分區管理](modules/README.zh-TW.md)是僅有的兩種選用附加條款，可在基礎協議允許的範圍內組合。社群處罰與申訴不屬於 ACMP 管轄範圍。經核實違反第五原則的採用者管理員將依據[服務條款](TERMS.zh-TW.md)失去官方支援資格，但著作權授權權利不受影響。
 
-## 參與專案
+## 參與專案與協議投稿
 
-歡迎透過 [Issues](https://github.com/Evan-Windproof/ACMP/issues) 和 Pull Requests 提出建議、實際管理案例、術語改進及翻譯貢獻。討論應聚焦規則本身，不針對特定社群或 AI 廠商。
+任何個人或組織均可免費投稿全新協議或衍生協議。審核標準及投稿流程詳見[投稿與貢獻指南](CONTRIBUTING.zh-TW.md)。
+
+完整協議及文件修正透過 [Pull Requests](https://github.com/Evan-Windproof/ACMP/pulls) 提交；協議構想、改進建議及邏輯漏洞透過 [Issues](https://github.com/Evan-Windproof/ACMP/issues/new/choose) 提交。審核不設固定處理期限。討論應聚焦規則本身，不針對特定社群或 AI 廠商。
 
 ## 授權條款與服務條款
 
