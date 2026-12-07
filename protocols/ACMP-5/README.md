@@ -6,7 +6,7 @@ English | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | [H
 
 ## Scope and rules
 
-- Prohibit AIC and AIA core content across G1–G5.
+- Prohibit AIC and AIA core content across G1–G5 by default. A listed protocol may expressly permit narrow, function-specific exceptions, such as translation or search results, without broadly permitting AI creative work.
 - Strictly restrict or prohibit R1–R3 discussion. State the permitted exceptions, if any, and the affected categories or contexts.
 - The prohibition does not extend to AI-built hosting platforms that are not core content, mere reference to AI output, or independent human-made imitations. Do not classify a work as AI content on resemblance alone, and recognize reliable evidence of human creation.
 - A ban on all private AI-related activity or on any work merely hosted on an AI-built platform is not compatible with ACMP.

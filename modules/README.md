@@ -14,7 +14,7 @@ S permits designated posting areas. Publicly specify the covered categories and 
 
 ## Compatibility
 
-Both clauses are compatible with ACMP-1 through ACMP-4 only for content otherwise permitted. For ACMP-5 they apply only to any AI-related discussion still permitted. Neither clause reopens prohibited content or restricts conduct protected by the five fundamental principles.
+Both clauses are compatible with ACMP-1 through ACMP-4 only for content otherwise permitted. For ACMP-5 they apply only to AI-related discussion or narrow exceptions expressly permitted by the adopted protocol. Neither clause reopens prohibited content or restricts conduct protected by the five fundamental principles.
 
 Use ACMP-n, ACMP-n-F, ACMP-n-S or ACMP-n-FS, followed by the version and publicly stated settings. F precedes S. An authorized configuration or compatible standard clause is not an independent modification. The five fundamental principles and the base protocol prevail; incompatible settings must be corrected. Disclosure and quality rules belong to the base protocols, not separate modules.
 
